@@ -11,12 +11,13 @@ iron-env/
 
 # Django
 portfolio/static/images/
+staticfiles/
 media/
 *.log
 
 # Environment
 .env
-
+ .vscode/
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
